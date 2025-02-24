@@ -1,6 +1,5 @@
 @import "tailwindcss";
 @plugin "daisyui" {
-    /* TODO: Experiment with this */
     themes: bumblebee --default;
 
     root: ":root";
