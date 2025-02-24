@@ -1,2 +1,11 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+    /* TODO: Experiment with this */
+    themes: bumblebee --default;
+
+    root: ":root";
+    include:;
+    exclude:;
+    prefix:;
+    logs: true;
+}
