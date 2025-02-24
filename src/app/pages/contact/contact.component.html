@@ -1,1 +1,60 @@
-<p>contact works!</p>
+<!---Creating the forms for user to input information-->
+<div class="contact-container">
+    <div class="image"></div>
+    <div class="form">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Name"
+                required
+            />
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Email"
+                required
+            />
+            <textarea
+                id="message"
+                name="message"
+                placeholder="Comment"
+                rows="4"
+                required
+            ></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+<!-----Javascript code to grab what the user puts into the forms and auto fill into whatever
+    mailing app that the user uses-->
+<script>
+    document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var message = document.getElementById("message").value;
+
+            //mailing to hoda.shamoon@gmail.com
+            //auto fills subject to contact from submission
+            //%0D%0A = new line
+            //email auto fill
+            //message auto fill
+            var mailtoLink =
+                "mailto:hoda.shamoon@gmail.com?subject=Contact Form Submission&body=Name: " +
+                encodeURIComponent(name) +
+                "%0D%0AEmail: " +
+                encodeURIComponent(email) +
+                "%0D%0AMessage: " +
+                encodeURIComponent(message);
+
+            window.location.href = mailtoLink;
+        });
+</script>
