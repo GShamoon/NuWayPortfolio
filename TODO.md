@@ -6,5 +6,6 @@
 - [ ] Transition animations
 - [ ] Improved overall styles
 - [ ] SCWEB uploader
-- [ ] Featured posts
+- [x] Featured posts
+- [ ] Animations (on card hover, load, etc...)
 

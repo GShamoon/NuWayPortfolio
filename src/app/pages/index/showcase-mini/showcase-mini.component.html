@@ -1,0 +1,30 @@
+<div
+    class="flex md:w-[60%] max-md:w-full mt-8 max-w-[1600px] m-auto justify-between flex-row h-[200px]"
+>
+    <div class="md:py-8 max-md:m-auto max-md:text-center">
+        <h1 class="text-5xl max-sm:text-3xl font-bold">Featured Styles</h1>
+        <p class="py-6">{{ data.getInfo().featured }}</p>
+    </div>
+
+    <img
+        src="placeholder.png"
+        class="block max-w-sm rounded-lg shadow-2xl w-[200px] h-[200px] max-md:hidden"
+    />
+</div>
+
+<div
+    class="grid md:mt-[100px] lg:w-[80%] xl:w-[65%] max-lg:px-4 max-w-[1600px] m-auto lg:grid-cols-3 max-lg:grid-cols-2 max-md:grid-cols-1 gap-4"
+>
+    <div *ngFor="let style of data.getStylesMini()">
+        <app-showcase-item
+            [title]="style.title"
+            [price]="style.price"
+            [tag]="style.tag"
+        />
+    </div>
+</div>
+
+<div class="text-center py-8">
+    <a routerLink="/showcase" class="btn btn-primary px-4 py-2 hover:bg-black hover:text-white">View More</a>
+</div>
+

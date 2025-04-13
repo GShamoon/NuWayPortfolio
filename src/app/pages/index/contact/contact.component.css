@@ -1,0 +1,49 @@
+.contact-container {
+    background-image: url("/contact/background.jpg") !important;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh !important;
+    min-height: 800px !important;
+    max-height: 1000px !important;
+}
+
+.contact-container label {
+    display: block;
+    font-size: 1.2em;
+    font-weight: bolder;
+    margin-bottom: 5px;
+}
+
+.contact-container form {
+    margin: auto;
+    width: 48%;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 80%;
+    display: block;
+    padding: 10px;
+    margin-bottom: 2em;
+    border: 2px solid #eee;
+}
+
+.contact-container button {
+    width: 40%;
+    padding: 5px;
+    transition: all 0.2s;
+    color: #fff;
+    background-color: #000;
+}
+
+.contact-container button:hover {
+    opacity: 0.8;
+}
+
+@media screen and (max-width: 770px) {
+    .contact-container form {
+        display: none;
+    }
+}

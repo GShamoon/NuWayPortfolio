@@ -1,35 +1,21 @@
 import { Routes } from "@angular/router";
 
-import { HomeComponent } from "./pages/home/home.component";
-import { AboutComponent } from "./pages/about/about.component";
+import { IndexComponent } from "./pages/index/index.component";
 import { ShowcaseComponent } from "./pages/showcase/showcase.component";
-import { ContactComponent } from "./pages/contact/contact.component";
 
 const title = " | Nuway Hair Windsor";
 
 export const routes: Routes = [
     {
         path: "",
-        component: HomeComponent,
+        component: IndexComponent,
         title: "Home",
-    },
-
-    {
-        path: "about",
-        component: AboutComponent,
-        title: "About",
     },
 
     {
         path: "showcase",
         component: ShowcaseComponent,
         title: "Showcase",
-    },
-
-    {
-        path: "contact",
-        component: ContactComponent,
-        title: "Contact",
     },
 ].map((n) => {
     n.title += title;

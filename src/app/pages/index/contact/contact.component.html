@@ -1,0 +1,68 @@
+<div class="contact-container flex justify-center align-center" id="contact">
+    <div
+        class="bg-base-100 lg:w-[80%] max-lg:mx-4 max-w-[1600px] my-[100px] shadow-xl md:flex space-around p-2 rounded-xl"
+    >
+        <div class="md:w-[49%] text-center">
+            <h2 class="text-4xl my-4 font-bold">Get in Touch</h2>
+
+            <p class="mb-5 w-[70%] m-auto">
+                {{ data.getInfo().about.location }}
+            </p>
+
+            <ol class="list">
+                <h2 class="text-2xl my-4 font-bold">Hours of Operation</h2>
+                <li *ngFor="let hour of data.getInfo().about.hours">{{ hour }}</li>
+            </ol>
+
+            <iframe
+                class="w-[95%] h-[40%] max-sm:w-full max-h-[150px] mt-4 m-auto"
+                width="400"
+                height="400"
+                src="https://maps.google.com/maps?q=NuWay%20Hair%20Salon&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                frameborder="0"
+                scrolling="no"
+                marginheight="0"
+                marginwidth="0"
+            ></iframe>
+        </div>
+
+        <form class="max-sm:hidden" [formGroup]="message" (ngSubmit)="send()">
+            <label for="name">Name</label>
+            <input
+                type="text"
+                class="input"
+                id="name"
+                name="name"
+                formControlName="name"
+                placeholder="John Smith"
+                required
+            />
+
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                class="input"
+                id="email"
+                name="email"
+                formControlName="email"
+                placeholder="john@example.com"
+                required
+            />
+
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                class="input resize-none"
+                name="message"
+                placeholder="Nice hair!"
+                formControlName="message"
+                rows="4"
+                required
+            ></textarea>
+
+            <button class="btn" type="submit" [disabled]="!message.valid">
+                Submit
+            </button>
+        </form>
+    </div>
+</div>

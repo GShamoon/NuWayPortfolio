@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from "@angular/core/testing";
 
-import { AboutComponent } from "./about.component";
+import { ShowcaseComponent } from "./showcase-mini.component";
 
-describe("AboutComponent", () => {
-    let component: AboutComponent;
-    let fixture: ComponentFixture<AboutComponent>;
+describe("ShowcaseComponent", () => {
+    let component: ShowcaseComponent;
+    let fixture: ComponentFixture<ShowcaseComponent>;
 
     beforeEach(async () => {
         await TestBed.configureTestingModule({
-            imports: [AboutComponent],
+            imports: [ShowcaseComponent],
         }).compileComponents();
 
-        fixture = TestBed.createComponent(AboutComponent);
+        fixture = TestBed.createComponent(ShowcaseComponent);
         component = fixture.componentInstance;
         fixture.detectChanges();
     });

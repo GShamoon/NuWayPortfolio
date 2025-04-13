@@ -1,11 +1,14 @@
-import { Component } from '@angular/core';
+import { Component } from "@angular/core";
+import { StaticService } from "../../services/static.service";
 
 @Component({
-    selector: 'app-footer',
+    selector: "app-footer",
     imports: [],
-    templateUrl: './footer.component.html',
-    styleUrl: './footer.component.css'
+    templateUrl: "./footer.component.html",
+    styleUrl: "./footer.component.css",
 })
 export class FooterComponent {
     date = new Date().getFullYear();
+
+    constructor(public data: StaticService) { }
 }

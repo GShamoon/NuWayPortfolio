@@ -1,21 +1,10 @@
-import { Component } from '@angular/core';
-import { NgFor } from '@angular/common';
-
-import { ShowcaseItemComponent } from '../../ui/showcase-item/showcase-item.component';
-import { StaticService } from '../../services/static.service';
+import { Component } from "@angular/core";
+import { NavbarComponent } from "../../ui/navbar/navbar.component";
 
 @Component({
-    selector: 'app-showcase',
-    imports: [
-        NgFor,
-        ShowcaseItemComponent
-    ],
-
-    templateUrl: './showcase.component.html',
-    styleUrl: './showcase.component.css'
+    selector: "app-showcase",
+    imports: [NavbarComponent],
+    templateUrl: "./showcase.component.html",
+    styleUrl: "./showcase.component.css",
 })
-export class ShowcaseComponent {
-    constructor(
-        public data: StaticService
-    ) { }
-}
+export class ShowcaseComponent {}

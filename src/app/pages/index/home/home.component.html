@@ -1,0 +1,38 @@
+<div class="parallax">
+    <app-navbar />
+    <div class="hero min-h-screen relative">
+        <div
+            class="hero-content flex-col lg:flex-row bg-white bg-opacity-80 p-8 rounded-lg shadow-2xl ring-4 ring-gray-200 z-10 relative lg:max-w-4xl max-lg:w-[80%] mx-auto"
+        >
+            <div>
+                <h1
+                    class="text-6xl font-bold text-[#ba3747] max-sm:text-center max-sm:text-4xl"
+                >
+                    NuWay Hair
+                </h1>
+                <p class="py-5 whitespace-normal">
+                    {{ data.getInfo().landing }}
+                </p>
+
+                <a
+                    class="btn bg-[#ba3747] text-white btn-wide p-2 rounded-lg max-lg:block max-lg:m-auto max-lg:my-2"
+                    href="#contact"
+                >
+                    Contact Us!
+                </a>
+
+                <button
+                    class="btn bg-[#ba3747] text-white btn-wide p-2 rounded-lg max-lg:block max-lg:m-auto"
+                    (click)="goToShowcase()"
+                >
+                    View Showcase
+                </button>
+            </div>
+
+            <img
+                src="index/logo.jpg"
+                class="w-50 h-auto rounded-xl shadow-2xl max-lg:hidden"
+            />
+        </div>
+    </div>
+</div>
