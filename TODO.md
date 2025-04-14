@@ -1,11 +1,11 @@
 # TODO
 
 - [x] Add socials to footer
-- [ ] Dynamic themes
-- [ ] Functional showcase search
+- [x] Functional showcase search
 - [x] Improved overall styles
-- [ ] SCWEB uploader
 - [x] Featured posts
+- [x] Showcase details page
+- [ ] SCWEB uploader
 - [ ] Transition animations
 - [ ] Animations (on card hover, load, etc...)
 
