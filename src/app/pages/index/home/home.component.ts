@@ -13,8 +13,8 @@ import { StaticService } from "../../../services/static.service";
 export class HomeComponent {
     constructor(
         private router: Router,
-        public data: StaticService
-    ) { }
+        public data: StaticService,
+    ) {}
 
     goToShowcase() {
         this.router.navigate(["/showcase"]);

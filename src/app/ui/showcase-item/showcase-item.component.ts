@@ -12,10 +12,9 @@ export class ShowcaseItemComponent {
     @Input() price = 0.0;
     @Input() tag: String | null = "";
 
-    // TODO: Dynamic pictures
     getBg() {
         return `
-            background: url('/placeholder.png');
+            background: url('/assets/${this.img}');
             background-repeat: no-repeat;
             background-attachment: fixed;
             background-position: center;

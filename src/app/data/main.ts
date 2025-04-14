@@ -1,10 +1,18 @@
+/*
+ * Placeholder data
+ * This is a fallback if the JSON file fails to load.
+ *
+ * TODO: This should be actual data for SEO
+ */
 export default {
     info: {
-        email: "hoda.shamoon@gmail.com",
-        landing: "Discover the best hair care products Windsor has to offer! Our expert team provides high-quality treatments and products to help you achieve healthy, beautiful hair.",
-        featured: "A small showcase of our hairstyles!",
+        email: "email@example.com",
+        landing:
+            "There was a problem loading the data! Parturient est massa lacus, ac ut tempor arcu sit dictum. Dignissim lorem consectetur, suspendisse posuere felis feugiat, ultrices metus gravida.",
+        featured: "Ut, aliquet blandit a, non hac diam quis fringilla dapibus.",
         about: {
-            location: "We are NuWay Hair Salon. Established in 2003! Your one stop shop for all things hair and beauty. We are located at 5400 Tecumseh Road E.",
+            location:
+                "Congue turpis magna vel dolor tempor laoreet pharetra et pharetra. Tortor, in curabitur nullam congue.",
             hours: [
                 "Sunday: Closed",
                 "Monday: Closed",
@@ -13,62 +21,68 @@ export default {
                 "Thursday: 9:00am - 6:00pm",
                 "Friday: 9:00am - 5:00pm",
                 "Saturday: 9:00am - 5:00pm",
-            ]
+            ],
         },
 
         contact: {
-            facebook: "https://www.facebook.com/p/NuWay-Hair-Salon-100063594732403/",
-            instagram: "https://www.instagram.com/nuwayhairsalon_hodashamoon/"
-        }
+            facebook: "https://www.facebook.com/",
+            instagram: "https://www.instagram.com/",
+        },
     },
 
     posts: [
         {
-            description: "Recent style we did! orem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus fermentum dignissim magna sed porttitor.",
+            description:
+                "Recent style we did! orem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus fermentum dignissim magna sed porttitor.",
             tags: ["HairCare", "Beauty"],
-            image: "placeholder-image.jpg",
-            link: "https://www.instagram.com/"
+            image: "placeholder.jpg",
+            link: "https://www.instagram.com/",
         },
 
         {
-            description: "Recent style we did! orem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus fermentum dignissim magna sed porttitor.",
+            description:
+                "Recent style we did! orem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus fermentum dignissim magna sed porttitor.",
             tags: ["StylistApproved"],
-            image: "placeholder-image.jpg",
-            link: "https://www.facebook.com/"
-        }
+            image: "placeholder.jpg",
+            link: "https://www.facebook.com/",
+        },
     ],
 
     styles: [
         {
-            title: "Hair Style #1",
-            img: "placeholder-image.jpg",
+            title: "Hair #1",
+            img: "placeholder.jpg",
             price: 25.99,
             tag: "New Arrival",
             featured: true,
+            previews: ["placeholder.jpg", "placeholder.jpg"],
         },
 
         {
-            title: "Hair Style #2",
-            img: "placeholder-image.jpg",
+            title: "Hair #2",
+            img: "placeholder.jpg",
             price: 25.99,
             tag: null,
             featured: true,
+            previews: ["placeholder.jpg", "placeholder.jpg"],
         },
 
         {
-            title: "Hair Style #3",
-            img: "placeholder-image.jpg",
+            title: "Hair #3",
+            img: "placeholder.jpg",
             price: 25.99,
             tag: null,
             featured: true,
+            previews: ["placeholder.jpg", "placeholder.jpg"],
         },
 
         {
-            title: "Hair Style #4",
-            img: "placeholder-image.jpg",
+            title: "Hair #4",
+            img: "placeholder.jpg",
             price: 25.99,
             tag: null,
             featured: false,
+            previews: ["placeholder.jpg", "placeholder.jpg"],
         },
     ],
 };

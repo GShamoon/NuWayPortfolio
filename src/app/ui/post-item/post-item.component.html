@@ -2,21 +2,14 @@
     <div class="flex items-center my-4">
         <div class="avatar mx-2">
             <div class="w-[2em] rounded-full">
-                <img
-                    src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
-                />
+                <img src="/index/profile.jpg" />
             </div>
         </div>
         <p class="font-bold">NuWay</p>
     </div>
 
-    <figure>
-        <a [href]="link" target="_blank">
-            <!-- TODO: THIS -->
-            <img
-                src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-            />
-        </a>
+    <figure [style]="getBg()">
+        <a [href]="link" target="_blank" class="w-full h-[200px]"></a>
     </figure>
 
     <div class="card-body">

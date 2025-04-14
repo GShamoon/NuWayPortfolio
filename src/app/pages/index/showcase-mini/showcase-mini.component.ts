@@ -12,5 +12,5 @@ import { StaticService } from "../../../services/static.service";
     styleUrl: "./showcase-mini.component.css",
 })
 export class ShowcaseComponent {
-    constructor(public data: StaticService) { }
+    constructor(public data: StaticService) {}
 }

@@ -10,5 +10,5 @@ import { StaticService } from "../../services/static.service";
 export class FooterComponent {
     date = new Date().getFullYear();
 
-    constructor(public data: StaticService) { }
+    constructor(public data: StaticService) {}
 }

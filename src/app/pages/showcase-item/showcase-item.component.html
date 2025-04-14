@@ -1,0 +1,8 @@
+<app-navbar />
+
+<div *ngIf="!style">
+    <h2>404 not found!</h2>
+</div>
+<div *ngIf="style">
+    <p>{{ style }}</p>
+</div>

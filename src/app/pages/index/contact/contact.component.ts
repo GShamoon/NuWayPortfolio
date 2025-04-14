@@ -17,7 +17,7 @@ export class ContactComponent {
         message: new FormControl(""),
     });
 
-    constructor(public data: StaticService) { }
+    constructor(public data: StaticService) {}
 
     send() {
         if (
@@ -27,7 +27,6 @@ export class ContactComponent {
         ) {
             return;
         }
-
 
         // TODO: Test
         window.location.href =

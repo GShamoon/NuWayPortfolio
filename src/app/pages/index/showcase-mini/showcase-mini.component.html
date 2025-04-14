@@ -7,7 +7,7 @@
     </div>
 
     <img
-        src="placeholder.png"
+        src="/index/featured.png"
         class="block max-w-sm rounded-lg shadow-2xl w-[200px] h-[200px] max-md:hidden"
     />
 </div>
@@ -16,15 +16,22 @@
     class="grid md:mt-[100px] lg:w-[80%] xl:w-[65%] max-lg:px-4 max-w-[1600px] m-auto lg:grid-cols-3 max-lg:grid-cols-2 max-md:grid-cols-1 gap-4"
 >
     <div *ngFor="let style of data.getStylesMini()">
-        <app-showcase-item
-            [title]="style.title"
-            [price]="style.price"
-            [tag]="style.tag"
-        />
+        <a [routerLink]="'/showcase/' + style.title">
+            <app-showcase-item
+                [title]="style.title"
+                [price]="style.price"
+                [img]="style.img"
+                [tag]="style.tag"
+            />
+        </a>
     </div>
 </div>
 
 <div class="text-center py-8">
-    <a routerLink="/showcase" class="btn btn-primary px-4 py-2 hover:bg-black hover:text-white">View More</a>
+    <a
+        routerLink="/showcase"
+        class="btn btn-primary px-4 py-2 hover:bg-black hover:text-white"
+    >
+        View More
+    </a>
 </div>
-

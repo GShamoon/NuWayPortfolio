@@ -15,4 +15,4 @@ import { ContactComponent } from "./contact/contact.component";
     templateUrl: "./index.component.html",
     styleUrl: "./index.component.css",
 })
-export class IndexComponent { }
+export class IndexComponent {}
