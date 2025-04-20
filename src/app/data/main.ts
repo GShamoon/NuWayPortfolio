@@ -79,7 +79,7 @@ export default {
         {
             title: "Hair #4",
             img: "placeholder.jpg",
-            price: 25.99,
+            price: null,
             tag: null,
             featured: false,
             previews: ["placeholder.jpg", "placeholder.jpg"],

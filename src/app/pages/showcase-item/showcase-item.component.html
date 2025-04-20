@@ -1,8 +1,33 @@
-<app-navbar />
-
-<div *ngIf="!style">
-    <h2>404 not found!</h2>
-</div>
+<app-not-found
+    *ngIf="!style && loaded"
+    message="Product not found!"
+    href="/showcase"
+/>
 <div *ngIf="style">
-    <p>{{ style }}</p>
+    <app-navbar />
+
+    <div>
+        <div class="sm:flex justify-center max-sm:text-center">
+            <div class="w-[200px] h-[200px] max-sm:hidden rounded-md" [style]="getBg()"></div>
+            <div class="ml-2 ">
+                <h2 class="text-4xl font-bold">{{ style.title }}</h2>
+            <div class="w-[200px] h-[200px] sm:hidden m-auto my-4 rounded-md" [style]="getBg()"></div>
+                <h4 class="font-bold">Price: <span>{{ style.price || "Unavailable" }}</span></h4>
+                <h4 *ngIf="style.tag" class="font-bold">Tag: {{ style.tag }}</h4>
+            </div>
+        </div>
+
+        <div class="text-center mt-8 max-sm:px-4">
+            <h2 class="font-bold text-2xl mb-2">Previews:</h2>
+            <h4 *ngIf="!style.previews.length" class="font-bold italic my-[100px] text-2xl mb-[200px]">No previews to show!</h4>
+            <div *ngIf="style.previews.length" class="flex justify-center flex-wrap">
+                <div *ngFor="let image of style.previews">
+                    <div [style]="getImg(image)" class="m-4 h-[250px] w-[250px]"></div>
+                </div>
+            </div>
+
+            <a routerLink="/showcase" class="btn px-8 py-2 mt-2 max-sm:w-full hover:bg-black hover:text-white">Go Back</a>
+        </div>
+
+    </div>
 </div>

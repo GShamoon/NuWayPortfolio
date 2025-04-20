@@ -9,6 +9,6 @@
 
     <div class="card-body font-bold">
         <p>{{ title }}</p>
-        <h2 class="card-title">${{ price }}</h2>
+        <h2 *ngIf="price != null" class="card-title">${{ price }}</h2>
     </div>
 </div>

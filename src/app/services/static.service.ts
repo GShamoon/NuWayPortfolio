@@ -1,5 +1,6 @@
 import { Injectable } from "@angular/core";
 import { HttpClient } from "@angular/common/http";
+import { Observable } from "rxjs";
 
 import type { Data } from "../data/type";
 import fallback from "../data/main";
@@ -22,9 +23,8 @@ export class StaticService {
     getStylesMini() { return this.data.styles.filter(f => f.featured); }
     getStyles() { return this.data.styles; }
 
-    getStyle(title: string) {
-        const s = this.data.styles.filter(t => t.title == title);
-        return s.length > 0 ? s[0] : null;
+    getData(): Observable<Data> {
+        return this.http.get<Data>("assets/data.json");
     }
 
     getPosts() { return this.data.posts; }

@@ -1,8 +1,9 @@
+import { NgIf } from "@angular/common";
 import { Component, Input } from "@angular/core";
 
 @Component({
     selector: "app-showcase-item",
-    imports: [],
+    imports: [NgIf],
     templateUrl: "./showcase-item.component.html",
     styleUrl: "./showcase-item.component.css",
 })

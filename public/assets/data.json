@@ -54,7 +54,7 @@
         {
             "title": "Hair Style #3",
             "img": "placeholder.jpg",
-            "price": 25.99,
+            "price": null,
             "tag": null,
             "featured": true,
             "previews": ["placeholder.jpg", "placeholder.jpg"]

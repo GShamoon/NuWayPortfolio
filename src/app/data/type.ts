@@ -22,7 +22,7 @@ export interface Post {
 export interface Style {
     title: string;
     img: string;
-    price: number;
+    price: number | null;
     tag: string | null;
     featured: boolean;
     previews: string[];
