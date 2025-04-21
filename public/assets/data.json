@@ -22,50 +22,34 @@
     },
     "posts": [
         {
-            "description": "Recent style we did! orem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus fermentum dignissim magna sed porttitor.",
+            "description": "Transformation of old full bleach to ombre ,Shadow root + Toner.",
             "tags": ["HairCare", "Beauty"],
-            "image": "placeholder.jpg",
-            "link": "https://www.instagram.com/"
+            "image": "InstagramShowcase.png",
+            "link": "https://www.instagram.com/p/DCfBD_USX2q/"
         },
         {
-            "description": "Recent style we did! orem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus fermentum dignissim magna sed porttitor.",
+            "description": "Beautiful Transformation Beige Blonde Highlights with wavy hair style.",
             "tags": ["StylistApproved"],
-            "image": "placeholder.jpg",
-            "link": "https://www.facebook.com/"
+            "image": "FacebookShowcase.png",
+            "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid036F3PYmtHwAEAzgcyw7bRh5Lk3xTFbRFwFWkJSooeg6RCocdsY9bjEujFgA5Ntprcl&id=100063594732403"
         }
     ],
     "styles": [
         {
-            "title": "Hair Style #1",
-            "img": "placeholder.jpg",
+            "title": "Wavy Hairstyles With Braids",
+            "img": "WavyBraids.png",
             "price": null,
             "tag": "New Arrival",
             "featured": true,
             "previews": []
         },
         {
-            "title": "Hair Style #2",
-            "img": "placeholder.jpg",
+            "title": "Wavy Hairstyle",
+            "img": "WavyBlondeHair.png",
             "price": null,
             "tag": null,
             "featured": true,
-            "previews": ["placeholder.jpg"]
-        },
-        {
-            "title": "Hair Style #3",
-            "img": "placeholder.jpg",
-            "price": null,
-            "tag": null,
-            "featured": true,
-            "previews": ["placeholder.jpg", "placeholder.jpg"]
-        },
-        {
-            "title": "Hair Style #4",
-            "img": "placeholder.jpg",
-            "price": null,
-            "tag": null,
-            "featured": false,
-            "previews": ["placeholder.jpg", "placeholder.jpg"]
+            "previews": ["WavyBrownHair.png", "WavyRedHair.png"]
         }
     ]
 }
