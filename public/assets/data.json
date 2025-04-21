@@ -50,6 +50,14 @@
             "tag": null,
             "featured": true,
             "previews": ["WavyBrownHair.png", "WavyRedHair.png"]
+        },
+        {
+            "title": "Straight Hairstyle",
+            "img": "StraightBrownHair.png",
+            "price": null,
+            "tag": "Hair Style",
+            "featured": true,
+            "previews": ["StraightRedHair.png"]
         }
     ]
 }
