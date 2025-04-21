@@ -10,7 +10,7 @@ import { Component, Input } from "@angular/core";
 export class ShowcaseItemComponent {
     @Input() title = "";
     @Input() img = "";
-    @Input() price = 0.0;
+    @Input() price: Number | null = 0.0;
     @Input() tag: String | null = "";
 
     getBg() {
