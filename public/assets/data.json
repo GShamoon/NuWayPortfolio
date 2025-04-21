@@ -38,7 +38,7 @@
         {
             "title": "Hair Style #1",
             "img": "placeholder.jpg",
-            "price": 25.99,
+            "price": null,
             "tag": "New Arrival",
             "featured": true,
             "previews": []
@@ -46,7 +46,7 @@
         {
             "title": "Hair Style #2",
             "img": "placeholder.jpg",
-            "price": 25.99,
+            "price": null,
             "tag": null,
             "featured": true,
             "previews": ["placeholder.jpg"]
@@ -62,7 +62,7 @@
         {
             "title": "Hair Style #4",
             "img": "placeholder.jpg",
-            "price": 25.99,
+            "price": null,
             "tag": null,
             "featured": false,
             "previews": ["placeholder.jpg", "placeholder.jpg"]
