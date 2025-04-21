@@ -11,8 +11,8 @@
             <div class="w-[200px] h-[200px] max-sm:hidden rounded-md" [style]="getBg()"></div>
             <div class="ml-2 ">
                 <h2 class="text-4xl font-bold">{{ style.title }}</h2>
-            <div class="w-[200px] h-[200px] sm:hidden m-auto my-4 rounded-md" [style]="getBg()"></div>
-                <h4 class="font-bold">Price: <span>{{ style.price || "Unavailable" }}</span></h4>
+                <div class="w-[200px] h-[200px] sm:hidden m-auto my-4 rounded-md" [style]="getBg()"></div>
+                <h4 *ngIf="style.price" class="font-bold">Price: <span>{{ style.price || "Unavailable" }}</span></h4>
                 <h4 *ngIf="style.tag" class="font-bold">Tag: {{ style.tag }}</h4>
             </div>
         </div>
