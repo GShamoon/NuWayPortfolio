@@ -47,7 +47,7 @@
             "title": "Wavy Hairstyle",
             "img": "WavyBlondeHair.png",
             "price": null,
-            "tag": null,
+            "tag": "Wavy",
             "featured": true,
             "previews": ["WavyBrownHair.png", "WavyRedHair.png"]
         },
