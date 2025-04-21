@@ -17,7 +17,6 @@ export class ShowcaseItemComponent {
         return `
             background: url('/assets/${this.img}');
             background-repeat: no-repeat;
-            background-attachment: fixed;
             background-position: center;
             background-size: cover;
         `;

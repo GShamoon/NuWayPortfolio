@@ -17,7 +17,6 @@ export class PostItemComponent {
         return `
             background: url('/assets/${this.image}');
             background-repeat: no-repeat;
-            background-attachment: fixed;
             background-position: center;
             background-size: cover;
         `;

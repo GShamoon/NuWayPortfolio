@@ -43,7 +43,6 @@ export class ShowcaseItemComponent implements OnInit {
         return `
             background: url('/assets/${this.style.img}');
             background-repeat: no-repeat;
-            background-attachment: fixed;
             background-position: center;
             background-size: cover;
         `;
@@ -55,7 +54,6 @@ export class ShowcaseItemComponent implements OnInit {
         return `
             background: url('/assets/${img}');
             background-repeat: no-repeat;
-            background-attachment: fixed;
             background-position: center;
             background-size: cover;
         `;
